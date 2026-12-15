@@ -28,16 +28,6 @@ This project is an interactive Sales Dashboard created using Microsoft Excel to 
 - Visual representation of sales data.
 - Business insights through charts and graphs.
 
-📷 Dashboard Preview
-
-Add your dashboard screenshot here.
-
-"![Sales Dashboard](dashboard.png)"
-
-📂 Project Files
-
-- "Sales Dashboard.xlsx" – Main Excel dashboard file.
-- "dashboard.png" – Dashboard preview image.
 
 💡 Key Learnings
 
